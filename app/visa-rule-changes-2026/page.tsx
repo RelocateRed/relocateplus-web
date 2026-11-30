@@ -18,8 +18,8 @@ export const metadata: Metadata = {
   title: { absolute: `${TITLE} | Relocate+` },
   description: DESCRIPTION,
   alternates: { canonical: URL },
-  openGraph: { type: "article", url: URL, title: TITLE, description: DESCRIPTION, siteName: "Relocate+", images: ["/opengraph-image.png"] },
-  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/opengraph-image.png"] },
+  openGraph: { type: "article", url: URL, title: TITLE, description: DESCRIPTION, siteName: "Relocate+", images: ["/opengraph-image-v2.png"] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/opengraph-image-v2.png"] },
 };
 
 const COUNTRY: Record<string, { name: string; flag: string }> = {

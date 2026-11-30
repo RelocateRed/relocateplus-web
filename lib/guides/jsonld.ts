@@ -24,7 +24,7 @@ export function guideJsonLd(g: Guide) {
           url: SITE_URL,
           logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png` },
         },
-        image: `${SITE_URL}/opengraph-image.png`,
+        image: `${SITE_URL}/opengraph-image-v2.png`,
         about: [g.kind === "topic" ? { "@type": "Thing", name: g.toName } : { "@type": "Country", name: g.toName }],
         citation: g.sources.map((s) => s.url),
       },

@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     siteName: "Relocate+",
     images: [
       {
-        url: "/opengraph-image.png",
+        url: "/opengraph-image-v2.png",
         width: 1200,
         height: 630,
         alt: "Relocate+",
@@ -88,7 +88,7 @@ export const metadata: Metadata = {
     title: "Relocate+",
     description:
       "Plan your international relocation with confidence.",
-    images: ["/opengraph-image.png"],
+    images: ["/opengraph-image-v2.png"],
   },
 
   icons: {

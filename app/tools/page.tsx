@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   title: { absolute: `${TITLE} | Relocate+` },
   description: DESCRIPTION,
   alternates: { canonical: URL },
-  openGraph: { type: "website", url: URL, title: TITLE, description: DESCRIPTION, siteName: "Relocate+", images: ["/opengraph-image.png"] },
+  openGraph: { type: "website", url: URL, title: TITLE, description: DESCRIPTION, siteName: "Relocate+", images: ["/opengraph-image-v2.png"] },
 };
 
 const TOOLS = [

@@ -37,13 +37,13 @@ export async function generateMetadata({
       siteName: "Relocate+",
       modifiedTime: guide.lastVerified,
       publishedTime: guide.datePublished,
-      images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: guide.h1 }],
+      images: [{ url: "/opengraph-image-v2.png", width: 1200, height: 630, alt: guide.h1 }],
     },
     twitter: {
       card: "summary_large_image",
       title: guide.title,
       description: guide.description,
-      images: ["/opengraph-image.png"],
+      images: ["/opengraph-image-v2.png"],
     },
   };
 }
