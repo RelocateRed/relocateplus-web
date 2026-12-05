@@ -21,12 +21,9 @@ interface ShareData {
 }
 
 async function getShare(token: string): Promise<ShareData | null> {
-  const { data, error } = await supabase
-    .from("roadmap_shares")
-    .select("*")
-    .eq("token", token)
-    .gt("expires_at", new Date().toISOString())
-    .single();
+  // Looks up exactly one share by its token (and only if it hasn't expired).
+  // The table itself is not readable from outside, so nobody can list shares.
+  const { data, error } = await supabase.rpc("get_roadmap_share", { p_token: token });
 
   if (error || !data) return null;
   return data as ShareData;
