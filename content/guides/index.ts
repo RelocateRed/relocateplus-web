@@ -28,7 +28,10 @@ import { netherlandsBsn } from "./netherlands-bsn";
 import { germanyAnmeldung } from "./germany-anmeldung";
 import { portugalAimaPermit } from "./portugal-aima-residence-permit";
 import { spainNonLucrativeVisa } from "./spain-non-lucrative-visa";
-import { ukReturnFromSpainPortugal } from "./uk-return-from-spain-portugal";
+import { ukReturnFromSpain } from "./uk-return-from-spain";
+import { ukReturnFromPortugal } from "./uk-return-from-portugal";
+import { tor1TransferOfResidence } from "./tor1-transfer-of-residence";
+import { spainTieRenewalBrexit } from "./spain-tie-renewal-brexit";
 import { portugalAfterBrexit } from "./portugal-after-brexit";
 import { spainAfterBrexit } from "./spain-after-brexit";
 
@@ -73,9 +76,13 @@ const ALL_GUIDES: Guide[] = [
   germanyAnmeldung,
   netherlandsBsn,
   // Batch 9: Brits after Brexit, and moving back
-  ukReturnFromSpainPortugal,
+  ukReturnFromSpain,
   portugalAfterBrexit,
   spainAfterBrexit,
+  // Batch 10: UK-return cluster and TIE renewal
+  ukReturnFromPortugal,
+  tor1TransferOfResidence,
+  spainTieRenewalBrexit,
 ];
 
 validateGuides(ALL_GUIDES);

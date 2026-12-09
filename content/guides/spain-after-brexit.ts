@@ -255,5 +255,5 @@ export const spainAfterBrexit: Guide = {
 
   appPitch:
     "Relocate+ puts your TIE appointment, the 6-month driving licence deadline and your TIE renewal in your agenda, and keeps your TIE, padrón certificate and healthcare papers in your document vault.",
-  related: ["moving-from-uk-to-spain", "spain-tie-card", "empadronamiento-spain-padron", "living-in-portugal-after-brexit", "moving-back-to-uk-from-spain-portugal"],
+  related: ["moving-from-uk-to-spain", "spain-tie-card", "empadronamiento-spain-padron", "living-in-portugal-after-brexit", "moving-back-to-uk-from-spain"],
 };

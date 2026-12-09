@@ -2,21 +2,21 @@ import type { Guide } from "@/lib/guides/types";
 
 const ACCESSED = "2026-11-11";
 
-export const ukReturnFromSpainPortugal: Guide = {
-  slug: "moving-back-to-uk-from-spain-portugal",
+export const ukReturnFromSpain: Guide = {
+  slug: "moving-back-to-uk-from-spain",
   status: "published",
   datePublished: "2026-11-11",
-  fromCode: "EU",
+  fromCode: "ES",
   toCode: "GB",
-  fromName: "Spain or Portugal",
+  fromName: "Spain",
   toName: "Moving back to the UK",
   kind: "topic",
   labels: { visas: "Who can move back, and how", costs: "Costs to plan for" },
 
-  title: "Moving Back to the UK from Spain or Portugal (2026): Checklist",
+  title: "Moving Back to the UK from Spain (2026): Step-by-Step Checklist",
   description:
-    "Returning to the UK from Spain or Portugal: ToR1 relief for your belongings, UK tax residence, NHS access, pets, cars, deregistering abroad and family visas.",
-  h1: "Moving back to the UK from Spain or Portugal: what to do before and after you return",
+    "Returning to the UK from Spain: deregister from the padrón, ToR1 relief for your belongings, UK tax residence, NHS access, pets, cars and family visas.",
+  h1: "Moving back to the UK from Spain: what to do before and after you return",
 
   summary: [
     {
@@ -24,8 +24,8 @@ export const ukReturnFromSpainPortugal: Guide = {
       sourceIds: ["govuk-tor", "govuk-moving"],
     },
     {
-      text: "Once you're back you'll usually be UK tax resident again, you can use the NHS when you can show you've returned to live here, and a partner who isn't British or settled needs a family visa. Before leaving Spain, deregister from the padrón and tell the foreigners' office and your health centre. In both countries, cancel your S1 if the NHS pays for your healthcare.",
-      sourceIds: ["govuk-tax-return", "govuk-nhs-return", "govuk-returning", "govuk-living-spain", "govuk-living-pt"],
+      text: "Once you're back you'll usually be UK tax resident again, you can use the NHS when you can show you've returned to live here, and a partner who isn't British or settled needs a family visa. Before leaving Spain, deregister from the padrón, tell the foreigners' office and your health centre, and cancel your S1 if the NHS pays for your healthcare.",
+      sourceIds: ["govuk-tax-return", "govuk-nhs-return", "govuk-returning", "govuk-living-spain"],
     },
   ],
 
@@ -50,7 +50,7 @@ export const ukReturnFromSpainPortugal: Guide = {
     },
     {
       name: "Partner or children who aren't British",
-      bestFor: "A Spanish, Portuguese or other non-British partner and family.",
+      bestFor: "A Spanish or other non-British partner and family.",
       requirement:
         "Family members who already have UK citizenship or settled status don't need to do anything. Others, including a future spouse, need a family visa before they move.",
       notes: [
@@ -83,11 +83,11 @@ export const ukReturnFromSpainPortugal: Guide = {
       sourceIds: ["govuk-living-spain"],
     },
     {
-      when: "Before you leave either country",
+      when: "Before you leave Spain",
       title: "Cancel your S1 if you have one",
       detail:
-        "If the NHS funds your Spanish or Portuguese healthcare through an S1 form, contact the NHS Overseas Healthcare Team to cancel it.",
-      sourceIds: ["govuk-living-spain", "govuk-living-pt"],
+        "If the NHS funds your Spanish healthcare through an S1 form, contact the NHS Overseas Healthcare Team to cancel it.",
+      sourceIds: ["govuk-living-spain"],
     },
     {
       when: "At least 3 weeks before travel",
@@ -121,7 +121,7 @@ export const ukReturnFromSpainPortugal: Guide = {
       when: "First weeks back",
       title: "Sort out UK tax, licence and schools",
       detail:
-        "Register for Self Assessment if you become self-employed or have other untaxed income. Use GOV.UK's licence tool to see how to exchange a Spanish or Portuguese driving licence, and apply to your local council for a state school place for children aged 4 or over in England.",
+        "Register for Self Assessment if you become self-employed or have other untaxed income. Use GOV.UK's licence tool to see how to exchange a Spanish driving licence, and apply to your local council for a state school place for children aged 4 or over in England.",
       sourceIds: ["govuk-tax-return", "govuk-licence-tool", "govuk-returning"],
     },
   ],
@@ -155,8 +155,8 @@ export const ukReturnFromSpainPortugal: Guide = {
       sourceIds: ["govuk-tax-return"],
     },
     {
-      text: "You're automatically UK resident for a tax year in which you spend 183 or more days in the UK. The UK has double taxation agreements with Spain and with Portugal so the same income isn't taxed twice. The UK tax year runs from 6 April to 5 April, so take advice on the year you move.",
-      sourceIds: ["govuk-residence", "govuk-living-spain", "govuk-living-pt", "govuk-tax-return"],
+      text: "You're automatically UK resident for a tax year in which you spend 183 or more days in the UK. The UK has a double taxation agreement with Spain so the same income isn't taxed twice. The UK tax year runs from 6 April to 5 April, so take advice on the year you move.",
+      sourceIds: ["govuk-residence", "govuk-living-spain", "govuk-tax-return"],
     },
   ],
 
@@ -181,7 +181,7 @@ export const ukReturnFromSpainPortugal: Guide = {
       sourceIds: ["govuk-pets", "govuk-pets-tapeworm"],
     },
     {
-      text: "Staying away too long if you might go back. With Withdrawal Agreement permanent residence you only lose it after more than 5 consecutive years outside that country, but before permanent residence you must spend at least 6 months in every 12 there.",
+      text: "Staying away too long if you might go back. With Withdrawal Agreement permanent residence you only lose it after more than 5 consecutive years outside Spain, but before permanent residence you must spend at least 6 months in every 12 there.",
       sourceIds: ["govuk-wa"],
     },
     {
@@ -197,7 +197,7 @@ export const ukReturnFromSpainPortugal: Guide = {
       sourceIds: ["govuk-nhs-return"],
     },
     {
-      q: "Do I pay import tax on my belongings when I move back from Spain or Portugal?",
+      q: "Do I pay import tax on my belongings when I move back from Spain?",
       a: "Not if HMRC approves Transfer of Residence relief. You need to have lived outside the UK for at least 12 consecutive months, have had the goods for at least 6 months and bring them in within 12 months of moving. Apply with form ToR1 before you ship. Without relief you pay Customs Duty and VAT.",
       sourceIds: ["govuk-tor", "govuk-moving"],
     },
@@ -207,17 +207,17 @@ export const ukReturnFromSpainPortugal: Guide = {
       sourceIds: ["govuk-tax-return", "govuk-residence"],
     },
     {
-      q: "Can I bring my dog back to the UK from Spain or Portugal?",
+      q: "Can I bring my dog back to the UK from Spain?",
       a: "Yes. The dog needs a microchip, a rabies vaccination given at least 21 full days before travel, a pet travel document and travel on an approved route. A vet must also give tapeworm treatment between 24 and 120 hours before you enter Great Britain and record it in the pet's document.",
       sourceIds: ["govuk-pets", "govuk-pets-tapeworm"],
     },
     {
-      q: "Do I lose my Spanish or Portuguese residence if I move back to the UK?",
-      a: "It depends on your status and how long you stay away. Under the Withdrawal Agreement, people with permanent residence only lose it after living outside that country for more than 5 consecutive years. If you don't have permanent residence yet, you must spend at least 6 months in any 12-month period there to keep your rights.",
+      q: "Do I lose my Spanish residence if I move back to the UK?",
+      a: "It depends on your status and how long you stay away. Under the Withdrawal Agreement, people with permanent residence only lose it after living outside Spain for more than 5 consecutive years. If you don't have permanent residence yet, you must spend at least 6 months in any 12-month period there to keep your rights.",
       sourceIds: ["govuk-wa"],
     },
     {
-      q: "Can my Spanish or Portuguese partner move to the UK with me?",
+      q: "Can my Spanish partner move to the UK with me?",
       a: "Only with the right status. A partner who already has UK citizenship or settled status can simply move. Otherwise they need a family visa before travelling. The earlier EU Settlement Scheme family permit route closed on 29 March 2022, except where there are reasonable grounds for a later return.",
       sourceIds: ["govuk-returning"],
     },
@@ -235,11 +235,10 @@ export const ukReturnFromSpainPortugal: Guide = {
     { id: "govuk-vehicles", title: "Importing vehicles into the UK", publisher: "GOV.UK", url: "https://www.gov.uk/importing-vehicles-into-the-uk", official: true, accessed: ACCESSED },
     { id: "govuk-licence-tool", title: "Exchange a non-GB driving licence", publisher: "GOV.UK", url: "https://www.gov.uk/exchange-nongb-driving-licence", official: true, accessed: ACCESSED },
     { id: "govuk-living-spain", title: "Living in Spain (updated 3 July 2026)", publisher: "GOV.UK", url: "https://www.gov.uk/guidance/living-in-spain", official: true, accessed: ACCESSED },
-    { id: "govuk-living-pt", title: "Living in Portugal (updated 10 July 2026)", publisher: "GOV.UK", url: "https://www.gov.uk/guidance/living-in-portugal", official: true, accessed: ACCESSED },
     { id: "govuk-wa", title: "The Withdrawal Agreement: what UK nationals need to know about citizens' rights", publisher: "GOV.UK", url: "https://www.gov.uk/guidance/the-withdrawal-agreement-what-uk-nationals-need-to-know-about-citizens-rights", official: true, accessed: ACCESSED },
   ],
 
   appPitch:
     "Relocate+ keeps the dates of your move back in one agenda, from the ToR1 application to your dog's tapeworm window and the 14-day vehicle notification, and stores your HMRC approval, pet papers and proof of address in your document vault.",
-  related: ["living-in-spain-after-brexit", "living-in-portugal-after-brexit", "moving-from-uk-to-spain", "moving-from-uk-to-portugal", "moving-abroad-with-a-dog-or-cat"],
+  related: ["tor1-form-transfer-of-residence-relief", "living-in-spain-after-brexit", "moving-back-to-uk-from-portugal", "spain-tie-renewal-brexit", "moving-abroad-with-a-dog-or-cat"],
 };
