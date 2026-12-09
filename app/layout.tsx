@@ -28,12 +28,12 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://relocate-plus.com"),
 
   title: {
-    default: "Relocate+",
+    default: "Relocate+: Relocation App to Plan Your Move Abroad",
     template: "%s | Relocate+",
   },
 
   description:
-    "Plan your international relocation with confidence. Organize documents, follow personalized roadmaps, securely manage important documents and stay ahead of every deadline.",
+    "The relocation app for moving abroad: a step-by-step roadmap, every visa and registration deadline, and your documents in one place. 91 countries.",
 
   keywords: [
     "Relocate+",
@@ -69,9 +69,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://relocate-plus.com",
-    title: "Relocate+",
+    title: "Relocate+: Relocation App to Plan Your Move Abroad",
     description:
-      "Plan your international relocation with confidence.",
+      "The relocation app for moving abroad: a step-by-step roadmap, every visa and registration deadline, and your documents in one place. 91 countries.",
     siteName: "Relocate+",
     images: [
       {
@@ -85,9 +85,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Relocate+",
+    title: "Relocate+: Relocation App to Plan Your Move Abroad",
     description:
-      "Plan your international relocation with confidence.",
+      "The relocation app for moving abroad: a step-by-step roadmap, every visa and registration deadline, and your documents in one place. 91 countries.",
     images: ["/opengraph-image-v2.png"],
   },
 

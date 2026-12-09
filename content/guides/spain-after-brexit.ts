@@ -13,7 +13,7 @@ export const spainAfterBrexit: Guide = {
   kind: "topic",
   labels: { visas: "Your situation", costs: "Healthcare and other costs" },
 
-  title: "Living in Spain After Brexit (2026): TIE, Green Certificate & EES",
+  title: "Living in Spain After Brexit: 2026 Rules, TIE & Green Certificate",
   description:
     "Brits in Spain in 2026: why to swap the green certificate for a TIE, EES at the border, visas for new arrivals, 90/180 days, the 6-month driving rule and healthcare.",
   h1: "Living in Spain after Brexit: what British residents and newcomers need to know in 2026",
@@ -202,6 +202,16 @@ export const spainAfterBrexit: Guide = {
   ],
 
   faqs: [
+    {
+      q: "Can I still live in Spain after Brexit?",
+      a: "Yes. If you were legally living in Spain before 1 January 2021, the Withdrawal Agreement protects your right to stay, and a TIE is the best proof of it. If you're moving now, you need a visa or residence permit first, just like other non-EU nationals.",
+      sourceIds: ["govuk-living-spain", "govuk-tie"],
+    },
+    {
+      q: "What are the rules for living in Spain after Brexit?",
+      a: "Residents from before 2021 keep their rights and should carry a TIE when they travel. Newcomers apply for a visa before moving, then register as residents, collect a TIE and sign on to the padrón. Your UK driving licence stops being valid for driving 6 months after you become resident, and every resident has to register to use the health service.",
+      sourceIds: ["govuk-living-spain", "govuk-tie", "govuk-driving-eu", "govuk-health-es"],
+    },
     {
       q: "Is the green residency certificate still valid in Spain?",
       a: "It still shows your rights under the Withdrawal Agreement, but it won't be accepted as proof of legal residence at Spanish or other Schengen borders and can't show you're exempt from EES. The Spanish authorities and the British Embassy strongly recommend exchanging it for a TIE.",
