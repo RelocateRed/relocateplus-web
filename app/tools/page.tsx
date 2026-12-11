@@ -23,6 +23,7 @@ const TOOLS = [
   { href: "/tools/schengen-calculator", icon: "📆", title: "Schengen 90/180 calculator", text: "Add your trips and see how many of your 90 days you've used and how long you can stay next time." },
   { href: "/tools/moving-deadline-planner", icon: "⏰", title: "Moving deadline planner", text: "Every official deadline for your move to Spain or Portugal, ready to add to your calendar." },
   { href: "/digital-nomad-visa-income-requirements", icon: "💶", title: "Visa income requirements compared", text: "Digital nomad and retirement visa income rules side by side, in your currency." },
+  { href: "/visa-rule-changes-2027", icon: "🗓️", title: "2027 rule changes", text: "Every confirmed visa and moving rule change for 2027, in date order." },
   { href: "/visa-rule-changes-2026", icon: "📰", title: "2026 rule changes", text: "Every visa and moving rule change our guides track, grouped by country." },
 ];
 

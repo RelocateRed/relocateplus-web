@@ -26,6 +26,7 @@ export function GET() {
     `- [Schengen 90/180 calculator](${SITE_URL}/tools/schengen-calculator): count Schengen days used in the last 180 and how long you can stay next time, using the European Commission's counting method`,
     `- [Moving deadline planner](${SITE_URL}/tools/moving-deadline-planner): official deadlines after arriving in Spain or Portugal (TIE, padrón, AIMA, Beckham Law, IFICI) with an .ics calendar export`,
     `- [Digital nomad visa income requirements 2026](${SITE_URL}/digital-nomad-visa-income-requirements): income and savings rules for digital nomad and retirement visas compared, with sources`,
+    `- [Visa and moving rule changes in 2027](${SITE_URL}/visa-rule-changes-2027): confirmed changes taking effect in 2027, in date order, with official sources`,
     `- [Visa and moving rule changes in 2026](${SITE_URL}/visa-rule-changes-2026): every rule change the guides track, by country, with sources`,
     "",
     "## Moving guides",

@@ -116,6 +116,12 @@ export default function RuleChangesPage() {
               the {total} recent changes that affect moves in 2026, grouped by country. Each one links to its source and to the
               guide where we explain what it means for your move.
             </p>
+            <p className="mt-4 text-base leading-7 text-slate-600">
+              Planning a move next year?{" "}
+              <Link href="/visa-rule-changes-2027" className="font-semibold !text-brand hover:underline">
+                See what changes in 2027 →
+              </Link>
+            </p>
             <nav aria-label="Countries" className="mt-8 flex flex-wrap gap-2">
               {groups.map((g) => (
                 <a key={g.code} href={`#${g.code.toLowerCase()}`} className="rounded-full border border-slate-200 bg-surface px-4 py-2 text-sm font-medium !text-slate-700 hover:border-blue-200 hover:!text-brand">

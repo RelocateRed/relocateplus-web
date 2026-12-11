@@ -70,6 +70,7 @@ export default function Footer() {
           { label: "Visa finder", href: "/tools/visa-finder" },
           { label: "Schengen calculator", href: "/tools/schengen-calculator" },
           { label: "All free tools →", href: "/tools" },
+          { label: "2027 rule changes", href: "/visa-rule-changes-2027" },
           { label: "2026 rule changes", href: "/visa-rule-changes-2026" },
           { label: "All moving guides →", href: "/guides" },
         ]
