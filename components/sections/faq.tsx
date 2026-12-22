@@ -32,7 +32,7 @@ const faqs = [
   {
     question: "Is Relocate+ free?",
     answer:
-      "Relocate+ is free to start — build your personalized roadmap and complete your first few tasks at no cost. A Pro subscription unlocks your complete roadmap, full document vault, and AI assistant.",
+      "Relocate+ is free to start: build your personalized roadmap and complete your first few tasks at no cost. To unlock your complete roadmap, full document vault and AI assistant, pay once with the Move Pass (12 months for one move) or choose a subscription with a 7-day free trial.",
   },
 ];
 export default function FAQ() {

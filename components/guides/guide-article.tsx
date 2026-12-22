@@ -58,7 +58,7 @@ function AppBox({ guide, variant }: { guide: Guide; variant: "inline" | "end" })
       </p>
       <p className="mt-3 text-lg leading-8 text-slate-700">{guide.appPitch}</p>
       <p className="mt-2 text-sm text-slate-500">
-        Free to start. Pro includes a 7-day free trial.
+        Free to start. Pay once with the Move Pass, or try a subscription free for 7 days.
       </p>
       {STORE_BADGES_LIVE ? (
         <StoreBadges campaign={campaign} className="mt-5" />
