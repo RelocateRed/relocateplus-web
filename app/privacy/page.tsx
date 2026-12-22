@@ -29,7 +29,7 @@ export default function PrivacyPage() {
             </Heading>
 
             <Text className="mt-8 text-lg">
-              Last updated: November 2026
+              Last updated: December 2026
             </Text>
 
           </div>
@@ -54,7 +54,7 @@ export default function PrivacyPage() {
                 Relocate+ ("we", "our", or "us") is committed to protecting
                 your privacy. This Privacy Policy explains how we collect,
                 use and protect your information when you use the
-                Relocate+ mobile application.
+                Relocate+ mobile application and our website.
               </p>
 
             </section>
@@ -70,9 +70,7 @@ export default function PrivacyPage() {
               </h3>
 
               <p className="mt-4 leading-8 text-slate-600">
-                When you create an account, we collect your email address.
-                This is used to authenticate your account and allow you to
-                access your data across devices.
+                When you create an account, we collect your email address. If you sign in with Apple or Google, we also receive the name and email address that service shares with us. We use this to sign you in and to let you access your data on other devices.
               </p>
 
               <h3 className="mt-8 text-xl font-semibold text-slate-900">
@@ -80,12 +78,47 @@ export default function PrivacyPage() {
               </h3>
 
               <p className="mt-4 leading-8 text-slate-600">
-                During onboarding we collect information about your
-                relocation plans including your origin country,
-                destination country, employment type, housing
-                preferences and timeline. This information is used
-                exclusively to generate your personalized relocation
-                roadmap.
+                During onboarding we ask for your name (optional), the country you live in, your destination, your passport country, your move date, who is moving with you, your work situation, your housing plans, what you have already arranged, and your main concern and priority. We use this to build your personalized relocation roadmap and to improve the app.
+              </p>
+
+              <h3 className="mt-8 text-xl font-semibold text-slate-900">
+                Documents and Photos
+              </h3>
+
+              <p className="mt-4 leading-8 text-slate-600">
+                If you use the document vault, we store the files and photos you upload, such as passport scans, visas and contracts, together with their name and status. Uploading is optional.
+              </p>
+
+              <h3 className="mt-8 text-xl font-semibold text-slate-900">
+                Family Members and Pets
+              </h3>
+
+              <p className="mt-4 leading-8 text-slate-600">
+                If you add family members, we store their name, relationship to you, age group, passport country and which of their documents are ready. If you add pets, we store their name, type, breed and requirements. Please only add other people if they are happy for you to do so.
+              </p>
+
+              <h3 className="mt-8 text-xl font-semibold text-slate-900">
+                Budget, Appointments and Progress
+              </h3>
+
+              <p className="mt-4 leading-8 text-slate-600">
+                We store the amounts you enter in the moving budget, the appointments you add, your completed tasks, your document status, your readiness score and your notification history in the app.
+              </p>
+
+              <h3 className="mt-8 text-xl font-semibold text-slate-900">
+                AI Assistant
+              </h3>
+
+              <p className="mt-4 leading-8 text-slate-600">
+                To answer your questions, the AI assistant uses the messages and photos you send it and information from your account: your name, your relocation profile, your roadmap and deadlines, the names and status of your documents, upcoming appointments, the family members and pets you added, and your budget totals. The files in your document vault are not sent to the AI. Your chats are saved on your phone, not on our servers. We do keep a count of the questions you ask, to apply the usage limits.
+              </p>
+
+              <h3 className="mt-8 text-xl font-semibold text-slate-900">
+                Purchases
+              </h3>
+
+              <p className="mt-4 leading-8 text-slate-600">
+                We receive information about your subscriptions and one-time purchases, such as the product, price, dates and status, and any creator code you used. Payments are processed entirely by Apple or Google. We never receive or store your payment card details.
               </p>
 
               <h3 className="mt-8 text-xl font-semibold text-slate-900">
@@ -93,21 +126,31 @@ export default function PrivacyPage() {
               </h3>
 
               <p className="mt-4 leading-8 text-slate-600">
-                We collect information about how you use the app,
-                including completed tasks, document status and your
-                overall relocation progress. This allows us to
-                personalize your experience and calculate your
-                readiness score.
+                We record how the app is used: the screens you open, important buttons you tap, your onboarding answers (not your name), purchase steps, your app version and device type, and an approximate location (country or region) based on your IP address. This is linked to an account ID or a random app ID. We use it to see what works and what to improve.
               </p>
 
               <h3 className="mt-8 text-xl font-semibold text-slate-900">
-                Subscription Information
+                Feedback and Support
               </h3>
 
               <p className="mt-4 leading-8 text-slate-600">
-                Relocate+ uses RevenueCat to manage subscriptions.
-                Payment information is processed entirely by Apple.
-                We never receive or store your payment card details.
+                We store the feedback you send in the app, the reason you give if you cancel, and any emails you send us.
+              </p>
+
+              <h3 className="mt-8 text-xl font-semibold text-slate-900">
+                Roadmap Emails
+              </h3>
+
+              <p className="mt-4 leading-8 text-slate-600">
+                If you choose &quot;Email me my roadmap&quot; without creating an account, we store your email address, and your name, route, move date, first tasks, readiness score and time zone if available. We send you 5 emails over about 2 weeks and then one a month. These emails also tell you about Relocate+ Pro. They stop when you unsubscribe, with the link in every email, or when you create an account with the same email address.
+              </p>
+
+              <h3 className="mt-8 text-xl font-semibold text-slate-900">
+                What Stays on Your Phone
+              </h3>
+
+              <p className="mt-4 leading-8 text-slate-600">
+                When you add deadlines to your phone calendar, we do not collect anything from that calendar. If you lock your document vault with Face ID or a fingerprint, your phone does the check and we never receive that data.
               </p>
 
             </section>
@@ -123,19 +166,18 @@ export default function PrivacyPage() {
               </p>
 
               <ul className="mt-6 list-disc space-y-3 pl-6 text-slate-600">
-
                 <li>Create and maintain your account.</li>
                 <li>Generate your personalized relocation roadmap.</li>
-                <li>Track your relocation progress.</li>
+                <li>Store your documents and track your relocation progress.</li>
                 <li>Provide AI-powered relocation guidance.</li>
-                <li>Manage subscriptions and premium access.</li>
-                <li>Send account-related communications.</li>
-
+                <li>Manage subscriptions, one-time purchases and premium access.</li>
+                <li>Understand how the app is used and improve it.</li>
+                <li>Send account-related emails and the roadmap emails you ask for.</li>
+                <li>Answer your questions and feedback.</li>
               </ul>
 
               <p className="mt-6 leading-8 text-slate-600">
-                We do not sell your personal information and we do not
-                use your information for advertising purposes.
+                We do not sell your personal information and we do not show ads in the app.
               </p>
 
             </section>
@@ -146,6 +188,10 @@ export default function PrivacyPage() {
                 4. Third-Party Services
               </h2>
 
+              <p className="mt-4 leading-8 text-slate-600">
+                These companies process data for us so that Relocate+ can work. Some of them process data outside the European Union, including in the United States.
+              </p>
+
               <div className="mt-8 space-y-8">
 
                 <div>
@@ -155,9 +201,7 @@ export default function PrivacyPage() {
                   </h3>
 
                   <p className="mt-3 leading-8 text-slate-600">
-                    Database and authentication provider. Your account
-                    information and relocation profile are securely
-                    stored using Supabase.
+                    Database, file storage and sign-in. Your account, relocation profile, uploaded documents and everything else you save in the app are stored with Supabase.
                   </p>
 
                 </div>
@@ -169,8 +213,19 @@ export default function PrivacyPage() {
                   </h3>
 
                   <p className="mt-3 leading-8 text-slate-600">
-                    Subscription management provider used to verify your
-                    premium subscription status.
+                    Manages purchases. It receives your account ID, your purchase information, basic device information and the country linked to your IP address, so we can check whether you have access to Relocate+ Pro.
+                  </p>
+
+                </div>
+
+                <div>
+
+                  <h3 className="text-xl font-semibold text-slate-900">
+                    PostHog
+                  </h3>
+
+                  <p className="mt-3 leading-8 text-slate-600">
+                    Product analytics in the app. It receives the app usage data described above. We use its servers in the European Union.
                   </p>
 
                 </div>
@@ -182,10 +237,31 @@ export default function PrivacyPage() {
                   </h3>
 
                   <p className="mt-3 leading-8 text-slate-600">
-                    Provides the AI assistant through Claude. Messages
-                    sent to the AI are processed to generate responses.
-                    Conversation history is not stored beyond the
-                    current session.
+                    Provides the AI assistant through Claude. It receives the messages, photos and account information described above, only when you use the assistant. Anthropic generally deletes this data within 30 days, unless it must keep it longer by law or to enforce its usage policy.
+                  </p>
+
+                </div>
+
+                <div>
+
+                  <h3 className="text-xl font-semibold text-slate-900">
+                    Resend
+                  </h3>
+
+                  <p className="mt-3 leading-8 text-slate-600">
+                    Sends the roadmap emails. It receives your email address and the content of the email.
+                  </p>
+
+                </div>
+
+                <div>
+
+                  <h3 className="text-xl font-semibold text-slate-900">
+                    Apple and Google
+                  </h3>
+
+                  <p className="mt-3 leading-8 text-slate-600">
+                    Process your payments and, if you choose it, sign you in with your Apple or Google account.
                   </p>
 
                 </div>
@@ -232,6 +308,14 @@ export default function PrivacyPage() {
 
               </div>
 
+              <h3 className="mt-8 text-xl font-semibold text-slate-900">
+                Links You Share
+              </h3>
+
+              <p className="mt-4 leading-8 text-slate-600">
+                If you share your progress from the app, we create a web page with your name, your route and your progress. Anyone who has the link can see it.
+              </p>
+
             </section>
 
             <section>
@@ -258,8 +342,20 @@ export default function PrivacyPage() {
 
               <p className="mt-4 leading-8 text-slate-600">
                 We retain your account data while your account remains
-                active. You may request deletion of your account and all
-                associated information at any time.
+                active. You can delete your account in the app at any time, under
+                Profile. The steps are on our{" "}
+                <a href="/delete-account" className="font-semibold text-brand underline">
+                  account deletion page
+                </a>
+                .
+              </p>
+
+              <p className="mt-4 leading-8 text-slate-600">
+                To have other data removed, such as usage data, purchase
+                records or the email address you left for roadmap emails,
+                email us at info@relocate-plus.com. We will delete it unless
+                we are legally required to keep it. Apple and Google keep
+                their own records of your purchases.
               </p>
 
             </section>
@@ -301,8 +397,10 @@ export default function PrivacyPage() {
 
               <p className="mt-4 leading-8 text-slate-600">
                 Relocate+ is not intended for children under the age of
-                13. We do not knowingly collect personal information
-                from children.
+                13, and children may not create an account. Parents and
+                guardians can add their children as family members to plan a
+                move. They decide which details to add and can remove them in
+                the app at any time.
               </p>
 
             </section>
