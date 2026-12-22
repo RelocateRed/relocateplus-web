@@ -29,7 +29,7 @@ export default function TermsPage() {
             </Heading>
 
             <Text className="mt-8 text-lg">
-              Last updated: July 2026
+              Last updated: December 2026
             </Text>
 
           </div>
@@ -93,23 +93,23 @@ export default function TermsPage() {
             <section>
 
               <h2 className="text-2xl font-bold text-slate-900">
-                4. Subscriptions and Billing
+                4. Plans and Billing
               </h2>
 
               <p className="mt-4 leading-8 text-slate-600">
-                Relocate+ offers auto-renewable subscriptions managed by Apple.
-                Payment is charged to your Apple ID account upon confirmation
-                of purchase.
+                Relocate+ Pro is available as an auto-renewing subscription (monthly or every 3 months) or as a one-time Move Pass. Purchases are made through the Apple App Store or Google Play and are charged to your store account when you confirm the purchase.
               </p>
 
               <p className="mt-4 leading-8 text-slate-600">
-                Subscriptions automatically renew unless cancelled at least
-                24 hours before the end of the current subscription period.
+                Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. You can manage or cancel a subscription at any time in your Apple ID settings (or at appleid.apple.com), or in Google Play under Payments &amp; subscriptions.
               </p>
 
               <p className="mt-4 leading-8 text-slate-600">
-                You can manage or cancel your subscription at any time in your
-                Apple ID account settings or at appleid.apple.com.
+                If you have a 6-month or annual subscription, it stays valid and keeps renewing on the same terms until you cancel it.
+              </p>
+
+              <p className="mt-4 leading-8 text-slate-600">
+                The Move Pass is a one-time purchase, not a subscription, and it does not renew. It unlocks Relocate+ Pro for one move (one origin country and one destination country) for 12 months from the date of purchase. Within 14 days of purchase you can change that move once at no cost. After that the pass stays on that move, and planning a different move requires a new Move Pass. Subscribers can change their move at any time.
               </p>
 
             </section>
@@ -121,9 +121,7 @@ export default function TermsPage() {
               </h2>
 
               <p className="mt-4 leading-8 text-slate-600">
-                A 7-day free trial is available to new subscribers only. If
-                you do not cancel before the trial ends, your subscription
-                will automatically begin and payment will be charged.
+                A 7-day free trial is available on subscription plans to new subscribers only. Some creator or offer codes may give a longer trial. If you do not cancel before the trial ends, your subscription begins automatically and payment is charged. The Move Pass has no free trial.
               </p>
 
             </section>
@@ -135,14 +133,11 @@ export default function TermsPage() {
               </h2>
 
               <p className="mt-4 leading-8 text-slate-600">
-                All purchases are processed by Apple. Refund requests must be
-                submitted through Apple's refund process at
-                reportaproblem.apple.com.
+                All purchases are processed by Apple or Google. Refund requests must be submitted through their refund process: for Apple at reportaproblem.apple.com, for Google Play through your Google Play order history.
               </p>
 
               <p className="mt-4 leading-8 text-slate-600">
-                Cancelling your subscription prevents future renewals but does
-                not provide a refund for the current billing period.
+                Cancelling a subscription prevents future renewals but does not provide a refund for the current billing period. If a Move Pass is refunded, the access it gave ends.
               </p>
 
             </section>
