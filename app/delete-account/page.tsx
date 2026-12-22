@@ -101,16 +101,69 @@ export default function DeleteAccountPage() {
               </ol>
             </div>
 
-            <div className="mt-8 rounded-3xl border border-red-400/20 bg-red-400/5 p-8">
-              <h2 className="font-heading text-xl font-semibold">
-                Important
+            <div className="mt-8 rounded-3xl border border-white/10 bg-white/[0.04] p-8 backdrop-blur-xl sm:p-10">
+              <h2 className="font-heading text-2xl font-semibold">
+                What is deleted
               </h2>
 
               <p className="mt-3 leading-7 text-slate-300">
-                Account deletion is permanent and cannot be undone. Your
-                account and associated personal data will be deleted in
-                accordance with our privacy practices, except where we are
-                legally required to retain certain information.
+                When you delete your account, we delete:
+              </p>
+
+              <ul className="mt-6 list-disc space-y-3 pl-6 leading-7 text-slate-300">
+                <li>Your account, email address and sign-in details.</li>
+                <li>Your name, relocation profile, roadmap, progress and notes.</li>
+                <li>The documents and photos you uploaded. If your app is older than version 1.5.0, we remove these files within 30 days.</li>
+                <li>Your family members, pets, budget, appointments and notifications.</li>
+                <li>Links you shared to your progress.</li>
+                <li>Your Move Pass, creator code and AI question count.</li>
+                <li>Your email address on our list for roadmap emails.</li>
+              </ul>
+            </div>
+
+            <div className="mt-8 rounded-3xl border border-white/10 bg-white/[0.04] p-8 backdrop-blur-xl sm:p-10">
+              <h2 className="font-heading text-2xl font-semibold">
+                What is kept, and for how long
+              </h2>
+
+              <p className="mt-3 leading-7 text-slate-300">
+                Some data is not deleted automatically:
+              </p>
+
+              <ul className="mt-6 list-disc space-y-3 pl-6 leading-7 text-slate-300">
+                <li>Purchase records, linked to an account ID: for as long as we need them for our accounts and taxes, up to 7 years. Apple, Google and RevenueCat, which manages our purchases, also keep purchase records.</li>
+                <li>App usage data, linked to an account ID and not to your name or email address: until you ask us to delete it.</li>
+                <li>Feedback you sent in the app: we keep the message, but no longer linked to your account.</li>
+                <li>Questions you asked the AI assistant: our AI provider, Anthropic, generally deletes these within 30 days.</li>
+                <li>AI chats saved on your phone: until you remove the app from your phone.</li>
+                <li>Copies in our database backups: for a limited time, until the backups are overwritten.</li>
+              </ul>
+            </div>
+
+            <div className="mt-8 rounded-3xl border border-white/10 bg-white/[0.04] p-8 backdrop-blur-xl sm:p-10">
+              <h2 className="font-heading text-2xl font-semibold">
+                Ask us to delete your data
+              </h2>
+
+              <p className="mt-3 leading-7 text-slate-300">
+                Can&apos;t open the app, or want your usage data deleted too?
+                Email info@relocate-plus.com from the email address of your
+                account, before you delete it if you can. We will delete
+                your data within 30 days, except what we are legally
+                required to keep.
+              </p>
+            </div>
+
+            <div className="mt-8 rounded-3xl border border-red-400/20 bg-red-400/5 p-8">
+              <h2 className="font-heading text-xl font-semibold">
+                Before you delete
+              </h2>
+
+              <p className="mt-3 leading-7 text-slate-300">
+                Account deletion is permanent and cannot be undone. It does
+                not cancel your subscription: cancel it first in your App
+                Store or Google Play settings. A Move Pass ends when you
+                delete your account.
               </p>
             </div>
 

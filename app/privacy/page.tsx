@@ -176,6 +176,21 @@ export default function PrivacyPage() {
                 <li>Answer your questions and feedback.</li>
               </ul>
 
+              <h3 className="mt-8 text-xl font-semibold text-slate-900">
+                Our Legal Grounds
+              </h3>
+
+              <p className="mt-4 leading-8 text-slate-600">
+                If European privacy law (GDPR) applies to you, we rely on these grounds:
+              </p>
+
+              <ul className="mt-6 list-disc space-y-3 pl-6 text-slate-600">
+                <li>Contract: to provide your account, roadmap, documents, AI assistant and purchases.</li>
+                <li>Legitimate interest: to understand how the app is used, improve it, keep it secure and handle feedback. You can object to this at any time.</li>
+                <li>Consent: for the roadmap emails you ask for and for Google Ads cookies on our website. You can withdraw it at any time.</li>
+                <li>Legal obligation: to keep records we are required to keep, for example for tax.</li>
+              </ul>
+
               <p className="mt-6 leading-8 text-slate-600">
                 We do not sell your personal information and we do not show ads in the app.
               </p>
@@ -385,6 +400,12 @@ export default function PrivacyPage() {
                 If you are located within the European Union, your
                 personal information is processed in accordance with the
                 General Data Protection Regulation (GDPR).
+              </p>
+
+              <p className="mt-4 leading-8 text-slate-600">
+                To use any of these rights, email info@relocate-plus.com. You
+                can also file a complaint with the data protection authority
+                in your country.
               </p>
 
             </section>
