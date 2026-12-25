@@ -11,7 +11,7 @@ const TITLE = "New Visa Rules in 2027: What Changes for Expats, by Date";
 const DESCRIPTION =
   "UK settlement after 10 years, the Dutch 30% ruling cut to 27%, Spain's new digital nomad income and Germany's Blue Card salaries: every confirmed 2027 change, with sources.";
 const URL = `${SITE_URL}/visa-rule-changes-2027`;
-const CHECKED = "2026-12-11";
+const CHECKED = "2026-12-25";
 
 export const metadata: Metadata = {
   title: { absolute: `${TITLE} | Relocate+` },
@@ -62,6 +62,20 @@ const CHANGES: Change[] = [
     sources: [
       { title: "The expat scheme (30% ruling) for foreign employees (Business.gov.nl)", url: "https://business.gov.nl/staff/employing-staff/the-expat-scheme-30-percent-ruling-in-the-netherlands/" },
       { title: "30% ruling: compensation for expats down to 27% (Business.gov.nl)", url: "https://business.gov.nl/amendments/30-percent-ruling-compensation-down-to-27-percent/" },
+    ],
+    guide: { href: "/guides/moving-from-us-to-netherlands", title: "Moving from the US to the Netherlands" },
+  },
+  {
+    date: "1 January 2027",
+    country: "Netherlands",
+    flag: "🇳🇱",
+    status: "Confirmed",
+    title: "Higher salaries for highly skilled migrants and the EU Blue Card",
+    text:
+      "The IND's salary thresholds rise every 1 January. From 2027 a highly skilled migrant needs €6,168 gross a month at 30 or older (2026: €5,942), €4,523 under 30 (2026: €4,357) and €3,241 under the reduced criterion (2026: €3,122). The EU Blue Card needs €6,168, or €4,935 under its reduced criterion. Holiday pay doesn't count, and IND fees rise 3.6% on the same day.",
+    who: "Anyone with a Dutch job offer who applies from 1 January, including people changing employer.",
+    sources: [
+      { title: "Fees and required amounts for 2027 known (IND, 16 December 2026)", url: "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known" },
     ],
     guide: { href: "/guides/moving-from-us-to-netherlands", title: "Moving from the US to the Netherlands" },
   },
@@ -130,7 +144,7 @@ const CHANGES: Change[] = [
 const FAQS = [
   {
     q: "What visa rules change in 2027?",
-    a: "Confirmed so far: Spain's digital nomad visa income rises with the minimum wage on 1 January, the Dutch 30% ruling drops to 27%, Germany's Blue Card salary floors rise, and on 27 January the UK moves most Skilled Workers to a 10-year route to settlement. ETIAS is expected in 2027 without a date.",
+    a: "Confirmed so far: Spain's digital nomad visa income rises with the minimum wage on 1 January, the Dutch 30% ruling drops to 27% and the Dutch highly skilled migrant salaries rise, Germany's Blue Card salary floors rise, and on 27 January the UK moves most Skilled Workers to a 10-year route to settlement. ETIAS is expected in 2027 without a date.",
   },
   {
     q: "When does ETIAS start?",

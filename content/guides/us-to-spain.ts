@@ -23,8 +23,8 @@ export const usToSpain: Guide = {
       sourceIds: ["es-la-nlv", "arc-iprem-2026"],
     },
     {
-      text: "The telework visa requires 200% of Spain's minimum wage; with the 2026 minimum wage at €17,094 a year, the official FAQ's monthly calculation gives €2,442 a month, or about €2,849 if your consulate uses the annual figure. The golden visa no longer exists: it ended for new applications on 3 April 2025.",
-      sourceIds: ["uge-faq", "es-ny-telework", "es-smi-2026", "kpmg-golden"],
+      text: "The telework visa requires 200% of Spain's minimum wage. From 1 January 2027 the minimum wage is €1,286 a month (€18,004 a year), so the official FAQ's monthly calculation gives €2,572 a month, or about €3,000.67 if your consulate uses the annual figure (2026: €2,442 or about €2,849). The golden visa no longer exists: it ended for new applications on 3 April 2025.",
+      sourceIds: ["uge-faq", "es-ny-telework", "es-smi-2027", "kpmg-golden"],
     },
   ],
 
@@ -34,8 +34,8 @@ export const usToSpain: Guide = {
     { label: "Where you apply", value: "Your Spanish consulate in the US (Los Angeles uses BLS centers)", sourceIds: ["es-la-nlv"] },
     { label: "IPREM (2026)", value: "€600/month · €7,200/year", sourceIds: ["arc-iprem-2026"] },
     { label: "Non-lucrative visa funds", value: "€28,800/year + €7,200 per dependant", sourceIds: ["es-la-nlv", "arc-iprem-2026"] },
-    { label: "Minimum wage (SMI 2026)", value: "€1,221 × 14 payments = €17,094/year", sourceIds: ["es-smi-2026"] },
-    { label: "Telework visa income", value: "200% of SMI: €2,442/month (official FAQ) or ≈ €2,849 (annual basis)", sourceIds: ["uge-faq", "es-ny-telework", "es-smi-2026"] },
+    { label: "Minimum wage (SMI) from 1 Jan 2027", value: "€1,286 × 14 payments = €18,004/year (2026: €17,094)", sourceIds: ["es-smi-2027", "es-smi-2026"] },
+    { label: "Telework visa income (2027)", value: "200% of SMI: €2,572/month (official FAQ method) or ≈ €3,000.67 (annual basis)", sourceIds: ["uge-faq", "es-ny-telework", "es-smi-2027"] },
     { label: "Visa fee for US citizens (LA, 2026)", value: "$140 + $13 residence permit fee", sourceIds: ["es-la-nlv"] },
   ],
 
@@ -55,12 +55,12 @@ export const usToSpain: Guide = {
       name: "International telework visa (digital nomad)",
       bestFor: "Remote employees and freelancers working for companies outside Spain.",
       requirement:
-        "Income of 200% of the minimum wage (€2,442/month per the official FAQ, or about €2,849 on an annual basis), plus 75% of SMI for the first family member and 25% for each additional one. Employees need three months with the company and written permission to work remotely; the company must be at least one year old.",
+        "Income of 200% of the minimum wage (from 2027: €2,572/month on the official FAQ's method, or about €3,000.67 on an annual basis), plus 75% of SMI for the first family member and 25% for each additional one. Employees need three months with the company and written permission to work remotely; the company must be at least one year old.",
       notes: [
         "You need a university degree or at least three years of relevant professional experience.",
         "The legal decision period at the New York consulate is 10 days.",
       ],
-      sourceIds: ["uge-faq", "es-ny-telework", "es-smi-2026"],
+      sourceIds: ["uge-faq", "es-ny-telework", "es-smi-2027"],
     },
     {
       name: "Golden visa (closed)",
@@ -77,8 +77,8 @@ export const usToSpain: Guide = {
       sourceIds: ["kpmg-golden"],
     },
     {
-      text: "The minimum wage rose to €1,221 per month (14 payments) for 2026 under Real Decreto 126/2026, which raises the telework visa threshold.",
-      sourceIds: ["es-smi-2026"],
+      text: "From 1 January 2027 the minimum wage rises to €1,286 per month (14 payments) under Real Decreto 1013/2026, up from €1,221 in 2026, which raises the telework visa threshold to €2,572 a month on the official FAQ's method.",
+      sourceIds: ["es-smi-2027", "uge-faq"],
     },
     {
       text: "From 1 January 2026, the Los Angeles consulate charges US citizens $140 for a national visa, more than other nationalities ($106).",
@@ -91,8 +91,8 @@ export const usToSpain: Guide = {
       when: "6+ months before",
       title: "Choose NLV or telework",
       detail:
-        "If any of your income comes from working — even remotely for a US employer — the non-lucrative visa is the wrong fit; the LA consulate says it does not allow teleworking. Run your numbers against IPREM (€600/month) or the minimum wage (€17,094/year).",
-      sourceIds: ["es-la-nlv", "arc-iprem-2026", "es-smi-2026"],
+        "If any of your income comes from working — even remotely for a US employer — the non-lucrative visa is the wrong fit; the LA consulate says it does not allow teleworking. Run your numbers against IPREM (€600/month) or the minimum wage (€18,004/year from 2027).",
+      sourceIds: ["es-la-nlv", "arc-iprem-2026", "es-smi-2027"],
     },
     {
       when: "4–6 months before",
@@ -213,8 +213,8 @@ export const usToSpain: Guide = {
     },
     {
       q: "What income do I need for Spain's digital nomad visa?",
-      a: "200% of the Spanish minimum wage. For 2026 the minimum wage is €17,094 a year, so the official FAQ's figure is €2,442 a month (200% of €1,221), while an annual calculation gives about €2,849. Add extra for family members. Confirm how your consulate calculates it.",
-      sourceIds: ["uge-faq", "es-ny-telework", "es-smi-2026"],
+      a: "200% of the Spanish minimum wage. From 1 January 2027 the minimum wage is €18,004 a year, so the official FAQ's method gives €2,572 a month (200% of €1,286), while an annual calculation gives about €3,000.67. In 2026 it was €2,442 or about €2,849. Add extra for family members, and confirm how your consulate calculates it.",
+      sourceIds: ["uge-faq", "es-ny-telework", "es-smi-2027"],
     },
     {
       q: "Does Spain still have a golden visa?",
@@ -233,6 +233,7 @@ export const usToSpain: Guide = {
     { id: "es-la-nlv", title: "Non-working (non-lucrative) residence visa (updated 11 Feb 2026)", publisher: "Consulate General of Spain in Los Angeles", url: "https://exteriores.gob.es/Consulados/losangeles/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx", official: true, accessed: ACCESSED },
     { id: "es-ny-telework", title: "Telework visa", publisher: "Consulate General of Spain in New York", url: "https://exteriores.gob.es/Consulados/nuevayork/en/ServiciosConsulares/Paginas/Consular/Visado-de-teletrabajo.aspx", official: true, accessed: ACCESSED },
     { id: "arc-iprem-2026", title: "El IPREM en 2026 y cómo afecta a los trámites de extranjería", publisher: "ARC Legal", url: "https://www.arc-legal.es/el-iprem-en-2026-que-es-cuanto-es-y-como-afecta-a-los-tramites-de-extranjeria/", official: false, accessed: ACCESSED },
+    { id: "es-smi-2027", title: "Real Decreto 1013/2026: salario mínimo interprofesional para 2027 (BOE, 19 November 2026)", publisher: "Boletín Oficial del Estado", url: "https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24189.pdf", official: true, accessed: "2026-12-25" },
     { id: "es-smi-2026", title: "Real Decreto 126/2026: salario mínimo interprofesional 2026", publisher: "Fieldfisher", url: "https://www.fieldfisher.com/es-es/locations/espana/actualidad/salario-minimo-interprofesional-2026", official: false, accessed: ACCESSED },
     { id: "kpmg-golden", title: "Spain: elimination of the golden visa (GMS Flash Alert 2025-008)", publisher: "KPMG", url: "https://kpmg.com/xx/en/our-insights/gms-flash-alert/flash-alert-2025-008.html", official: false, accessed: ACCESSED },
     { id: "boe-irpf", title: "Ley 35/2006 del IRPF (consolidated text, art. 9: 183-day rule)", publisher: "Boletín Oficial del Estado", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764", official: true, accessed: ACCESSED },

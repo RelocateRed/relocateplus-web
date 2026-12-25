@@ -12,9 +12,9 @@ import { SITE_URL } from "@/lib/site";
 import AppQr from "@/components/ui/app-qr";
 import AppDownload from "@/components/ui/app-download";
 
-const TITLE = "Digital Nomad Visa Income Requirements 2026: Compared";
+const TITLE = "Digital Nomad Visa Income Requirements 2027: Compared";
 const DESCRIPTION =
-  "Minimum income for digital nomad and retirement visas in 2026 — Spain, Portugal, Dubai, Mexico and Thailand — side by side in your currency, each with its official source.";
+  "Minimum income for digital nomad and retirement visas in 2027 — Spain, Portugal, Dubai, Mexico and Thailand — side by side in your currency, each with its official source.";
 const URL = `${SITE_URL}/digital-nomad-visa-income-requirements`;
 const CHECKED = "2026-10-28";
 
@@ -34,11 +34,11 @@ const PASSIVE = ["es-nlv", "pt-d7", "mx-temp"];
 const FAQS = [
   {
     q: "Which digital nomad visa has the lowest income requirement?",
-    a: "Of the routes we track, Spain's international telework visa: €2,442 a month in 2026 (200% of Spain's minimum wage), although some consulates calculate it from the annual minimum wage, about €2,849 a month.",
+    a: "Of the routes we track, Spain's international telework visa: from 1 January 2027 it's €2,572 a month (200% of Spain's new minimum wage of €1,286), although some consulates calculate it from the annual minimum wage, about €3,000.67 a month. In 2026 it was €2,442.",
   },
   {
     q: "How much income do I need for Portugal's digital nomad visa?",
-    a: "€3,680 a month in 2026 — four times Portugal's minimum wage of €920 — averaged over the last three months.",
+    a: "€3,680 a month — four times Portugal's minimum wage of €920 — averaged over the last three months. The figure goes up once Portugal publishes its 2027 minimum wage in the Diário da República.",
   },
   {
     q: "Is there a digital nomad visa based on savings instead of income?",
@@ -82,14 +82,15 @@ export default async function IncomeRequirementsPage() {
               Checked {new Date(CHECKED).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}
             </p>
             <h1 className="mt-5 text-4xl font-bold leading-tight tracking-tight text-slate-900 sm:text-5xl">
-              Digital nomad visa income requirements in 2026, compared
+              Digital nomad visa income requirements in 2027, compared
             </h1>
             <div className="mt-6 rounded-[28px] border border-blue-100 bg-gradient-to-br from-tint to-surface p-6 sm:p-7">
               <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand">Short answer</p>
               <p className="mt-3 text-lg leading-8 text-slate-700">
-                Spain's telework visa has the lowest monthly figure of the routes we track: €2,442. Portugal's D8 asks
-                €3,680, Dubai US$3,500 and Mexico about MXN 79,771 a month. Thailand's DTV wants 500,000 THB in savings
-                instead. Each figure links to its official source.
+                Spain's telework visa has the lowest monthly figure of the routes we track: €2,572 from 1 January 2027.
+                Portugal's D8 asks €3,680, Dubai US$3,500 and Mexico about MXN 79,771 a month. Thailand's DTV wants
+                500,000 THB in savings instead. Portugal's and Mexico's figures rise when their new minimum wage and wage
+                unit are published; until then the amounts shown apply. Each figure links to its official source.
               </p>
             </div>
           </div>

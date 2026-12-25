@@ -14,7 +14,7 @@ export const usToNetherlands: Guide = {
 
   title: "Moving from the US to the Netherlands: 2026 Checklist (DAFT)",
   description:
-    "DAFT for self-employed Americans, 2026 highly skilled migrant salaries, IND fees, 5-day municipal registration, health insurance and the 30% ruling.",
+    "DAFT for self-employed Americans, 2027 highly skilled migrant salaries, IND fees, 5-day municipal registration, health insurance and the 30% ruling.",
   h1: "Moving from the US to the Netherlands: the complete 2026 checklist",
 
   summary: [
@@ -32,9 +32,9 @@ export const usToNetherlands: Guide = {
 
   keyFacts: [
     { label: "Entry visa (MVV)", value: "Not needed for US citizens", sourceIds: ["ind-mvv"] },
-    { label: "Highly skilled migrant salary (2026)", value: "€5,942/month (30+) · €4,357 (under 30) · €3,122 (recent Dutch graduates)", sourceIds: ["ind-income-2026"] },
+    { label: "Highly skilled migrant salary from 1 Jan 2027", value: "€6,168/month (30+) · €4,523 (under 30) · €3,241 (reduced criterion)", sourceIds: ["ind-2027"] },
     { label: "DAFT investment", value: "Usually €4,500 in your own business", sourceIds: ["gt-daft"] },
-    { label: "IND fee (self-employed or highly skilled)", value: "€423", sourceIds: ["ind-fees"] },
+    { label: "IND fee (self-employed or highly skilled)", value: "€423 in 2026; fees rise 3.6% on 1 January 2027", sourceIds: ["ind-fees", "ind-2027"] },
     { label: "Register with municipality", value: "Within 5 days of arrival (if staying 4+ months)", sourceIds: ["nl-register"] },
     { label: "Dutch health insurance", value: "Within 4 months of arrival", sourceIds: ["nl-health"] },
   ],
@@ -55,18 +55,18 @@ export const usToNetherlands: Guide = {
       name: "Highly skilled migrant (kennismigrant)",
       bestFor: "Professionals with a job offer from a Dutch employer that is an IND-recognised sponsor.",
       requirement:
-        "Only a recognised sponsor can apply, and your gross monthly salary must meet the 2026 threshold: €5,942 if you're 30 or older, €4,357 if you're under 30, or €3,122 under the reduced criterion for recent graduates. Holiday allowance doesn't count toward it.",
+        "Only a recognised sponsor can apply, and your gross monthly salary must meet the threshold that applies on the date of application. From 1 January 2027 that's €6,168 if you're 30 or older, €4,523 if you're under 30, or €3,241 under the reduced criterion for recent graduates (2026: €5,942, €4,357 and €3,122). Holiday allowance doesn't count toward it.",
       notes: [
         "The IND aims to decide within two weeks of receiving the employer's application.",
       ],
-      sourceIds: ["ind-income-2026", "bgn-hsm"],
+      sourceIds: ["ind-2027", "ind-income-2026", "bgn-hsm"],
     },
     {
       name: "EU Blue Card",
       bestFor: "Graduates with a higher-paid Dutch job offer who want EU mobility.",
       requirement:
-        "A 2026 gross monthly salary of at least €5,942, or €4,754 under the reduced criterion for recent graduates.",
-      sourceIds: ["ind-income-2026"],
+        "From 1 January 2027, a gross monthly salary of at least €6,168, or €4,935 under the reduced criterion (2026: €5,942 and €4,754).",
+      sourceIds: ["ind-2027", "ind-income-2026"],
     },
   ],
 
@@ -86,8 +86,8 @@ export const usToNetherlands: Guide = {
       when: "3–6 months before",
       title: "Choose DAFT or a sponsored job",
       detail:
-        "With a Dutch employer that's a recognised sponsor, they apply for you as a highly skilled migrant. If you'll work for yourself, DAFT is the treaty route open to Americans. Check the 2026 salary or investment figures first.",
-      sourceIds: ["bgn-hsm", "ind-income-2026", "gt-daft"],
+        "With a Dutch employer that's a recognised sponsor, they apply for you as a highly skilled migrant. If you'll work for yourself, DAFT is the treaty route open to Americans. Check the salary figures for the year you apply (they change every 1 January) or the DAFT investment amount first.",
+      sourceIds: ["bgn-hsm", "ind-2027", "gt-daft"],
     },
     {
       when: "1–3 months before",
@@ -135,7 +135,7 @@ export const usToNetherlands: Guide = {
 
   documents: [
     { item: "Valid US passport", sourceIds: ["ind-mvv"] },
-    { item: "Signed employment contract meeting the 2026 salary threshold (highly skilled migrant)", sourceIds: ["ind-income-2026"] },
+    { item: "Signed employment contract meeting the salary threshold on the application date (highly skilled migrant)", sourceIds: ["ind-2027", "ind-income-2026"] },
     { item: "Business plan and proof of capital invested, usually €4,500 (DAFT)", sourceIds: ["gt-daft"] },
     { item: "Proof of a genuine business for DAFT extensions", sourceIds: ["gt-daft"] },
     { item: "Proof of address for municipal registration", sourceIds: ["nl-register"] },
@@ -144,7 +144,7 @@ export const usToNetherlands: Guide = {
   ],
 
   costs: [
-    { item: "IND fee — self-employed (incl. DAFT), first application or extension", amount: "€423", sourceIds: ["ind-fees"] },
+    { item: "IND fee — self-employed (incl. DAFT), first application or extension", amount: "€423 (2026)", note: "IND fees rise 3.6% from 1 January 2027; check the IND fee page for the new amount.", sourceIds: ["ind-fees", "ind-2027"] },
     { item: "IND fee — highly skilled migrant", amount: "€423", note: "Usually paid by the sponsoring employer.", sourceIds: ["ind-fees", "bgn-hsm"] },
     { item: "IND fee — partner or family member", amount: "€254", sourceIds: ["ind-fees"] },
     { item: "IND fee — child under 18 with an adoptive or foster parent (incl. born in NL)", amount: "€85", sourceIds: ["ind-fees"] },
@@ -201,9 +201,9 @@ export const usToNetherlands: Guide = {
       sourceIds: ["gt-daft"],
     },
     {
-      q: "What salary do I need as a highly skilled migrant in 2026?",
-      a: "€5,942 gross per month if you're 30 or older, €4,357 if you're under 30, and €3,122 under the reduced criterion for recent graduates.",
-      sourceIds: ["ind-income-2026"],
+      q: "What salary do I need as a highly skilled migrant in 2027?",
+      a: "From 1 January 2027: €6,168 gross per month if you're 30 or older, €4,523 if you're under 30, and €3,241 under the reduced criterion for recent graduates, without holiday pay. In 2026 the figures were €5,942, €4,357 and €3,122.",
+      sourceIds: ["ind-2027", "ind-income-2026"],
     },
     {
       q: "How soon must I register in the Netherlands?",
@@ -219,6 +219,7 @@ export const usToNetherlands: Guide = {
 
   sources: [
     { id: "ind-mvv", title: "MVV exemptions", publisher: "IND (Dutch Immigration and Naturalisation Service)", url: "https://ind.nl/en/mvv-exemptions", official: true, accessed: ACCESSED },
+    { id: "ind-2027", title: "Fees and required amounts for 2027 known (16 December 2026)", publisher: "IND", url: "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known", official: true, accessed: "2026-12-25" },
     { id: "ind-income-2026", title: "Required amounts income requirements", publisher: "IND", url: "https://ind.nl/en/required-amounts-income-requirements", official: true, accessed: ACCESSED },
     { id: "ind-fees", title: "Fees: costs of an application", publisher: "IND", url: "https://ind.nl/en/fees-costs-of-an-application", official: true, accessed: ACCESSED },
     { id: "bgn-hsm", title: "Residence permit for highly skilled migrant", publisher: "Business.gov.nl (Netherlands Enterprise Agency)", url: "https://business.gov.nl/coming-to-the-netherlands/permits-and-visa/residence-permit-for-highly-skilled-migrant/", official: true, accessed: ACCESSED },

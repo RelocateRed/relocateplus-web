@@ -180,8 +180,8 @@ export const germanyOpportunityCard: Guide = {
     },
     {
       q: "Should I get the Opportunity Card or an EU Blue Card?",
-      a: "If you already have a qualified job offer for at least six months paying €50,700 gross or more in 2026 (€45,934.20 for shortage occupations, IT and recent graduates), the Blue Card is the direct route. The Opportunity Card is for searching without an offer.",
-      sourceIds: ["mig-blue-card", "ba-blue-card-2026", "mig-opportunity-card"],
+      a: "If you already have a qualified job offer for at least six months paying €53,100 gross or more from 1 January 2027 (€48,108.60 for shortage occupations, IT and recent graduates; 2026: €50,700 and €45,934.20), the Blue Card is the direct route. The Opportunity Card is for searching without an offer.",
+      sourceIds: ["mig-blue-card", "ba-blue-card-2026", "de-bbg-2027", "mig-opportunity-card"],
     },
     {
       q: "How much does the Opportunity Card cost?",
@@ -195,6 +195,7 @@ export const germanyOpportunityCard: Guide = {
     { id: "aa-fees", title: "Visa fees", publisher: "Federal Foreign Office (Auswärtiges Amt)", url: "https://www.auswaertiges-amt.de/en/visa-service/215870-215870", official: true, accessed: ACCESSED },
     { id: "kopenhagen-pdf", title: "Opportunity Card: required documents (June 2024)", publisher: "German Embassy Copenhagen", url: "https://kopenhagen.diplo.de/blob/2664066/ff0e34d1fc8e20545c48b3015d2bbfbb/opportunity-card-data.pdf", official: true, accessed: ACCESSED },
     { id: "ba-blue-card-2026", title: "EU Blue Card (Issue 03/2026)", publisher: "Federal Employment Agency (ZAV)", url: "https://www.arbeitsagentur.de/vor-ort/zav/working-and-living-in-germany/iss-en/issue-03-2026/blue-card", official: true, accessed: ACCESSED },
+    { id: "de-bbg-2027", title: "Beitragsbemessungsgrenzen steigen 2027 (pension ceiling €106,200)", publisher: "Federal Government (bundesregierung.de)", url: "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638", official: true, accessed: "2026-12-25" },
     { id: "mig-blue-card", title: "EU Blue Card", publisher: "Make it in Germany (Federal Government portal)", url: "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card", official: true, accessed: ACCESSED },
   ],
 

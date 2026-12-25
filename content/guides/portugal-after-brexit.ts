@@ -230,5 +230,5 @@ export const portugalAfterBrexit: Guide = {
 
   appPitch:
     "Relocate+ puts the expiry dates of your residence card and UK driving licence in your agenda with reminders, and keeps your card, NIF and health number together in your document vault.",
-  related: ["moving-from-uk-to-portugal", "portugal-aima-residence-permit", "how-to-get-nif-portugal", "living-in-spain-after-brexit", "moving-back-to-uk-from-portugal"],
+  related: ["moving-from-uk-to-portugal", "portugal-aima-residence-permit", "how-to-get-nif-portugal", "living-in-spain-after-brexit", "moving-back-to-uk-from-portugal", "tor1-form-transfer-of-residence-relief"],
 };

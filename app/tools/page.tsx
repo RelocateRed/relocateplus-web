@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 const TOOLS = [
-  { href: "/tools/visa-finder", icon: "🧭", title: "Visa finder", text: "Answer a few questions and see which visas fit your move, checked against each 2026 money rule." },
+  { href: "/tools/visa-finder", icon: "🧭", title: "Visa finder", text: "Answer a few questions and see which visas fit your move, checked against each current money rule, including 2027 changes." },
   { href: "/tools/schengen-calculator", icon: "📆", title: "Schengen 90/180 calculator", text: "Add your trips and see how many of your 90 days you've used and how long you can stay next time." },
   { href: "/tools/moving-deadline-planner", icon: "⏰", title: "Moving deadline planner", text: "Every official deadline for your move to Spain or Portugal, ready to add to your calendar." },
   { href: "/digital-nomad-visa-income-requirements", icon: "💶", title: "Visa income requirements compared", text: "Digital nomad and retirement visa income rules side by side, in your currency." },

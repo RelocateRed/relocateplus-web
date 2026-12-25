@@ -55,8 +55,8 @@ export const ukToSpain: Guide = {
       name: "Digital nomad / telework visa",
       bestFor: "Remote employees and freelancers working for companies outside Spain.",
       requirement:
-        "Income of 200% of Spain's minimum wage (€2,442/month per the official FAQ, or about €2,849 if based on €17,094 a year), three months with your employer (or clients), and a company that has existed for at least a year.",
-      sourceIds: ["uge-faq", "es-london-telework", "es-smi-2026"],
+        "Income of 200% of Spain's minimum wage (from 1 January 2027: €2,572/month on the official FAQ's method, or about €3,000.67 if based on €18,004 a year), three months with your employer (or clients), and a company that has existed for at least a year.",
+      sourceIds: ["uge-faq", "es-london-telework", "es-smi-2027"],
     },
   ],
 
@@ -221,6 +221,7 @@ export const ukToSpain: Guide = {
     { id: "pl-ees", title: "EES fully operational since 10 April 2026", publisher: "Government of Poland (EU member state notice)", url: "https://www.gov.pl/web/usa-en/entryexit-system---full-implementation-from-april-10th-2026", official: true, accessed: ACCESSED },
     { id: "gulfnews-etias", title: "Europe scraps 2026 ETIAS launch timeline (11 Aug 2026)", publisher: "Gulf News", url: "https://gulfnews.com/amp/story/business%2Ftourism%2Feurope-scraps-2026-etias-launch-timeline-travellers-wont-need-permit-yet-1.500637255", official: false, accessed: ACCESSED },
     { id: "arc-iprem-2026", title: "El IPREM en 2026 y cómo afecta a los trámites de extranjería", publisher: "ARC Legal", url: "https://www.arc-legal.es/el-iprem-en-2026-que-es-cuanto-es-y-como-afecta-a-los-tramites-de-extranjeria/", official: false, accessed: ACCESSED },
+    { id: "es-smi-2027", title: "Real Decreto 1013/2026: salario mínimo interprofesional para 2027 (BOE, 19 November 2026)", publisher: "Boletín Oficial del Estado", url: "https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24189.pdf", official: true, accessed: "2026-12-25" },
     { id: "es-smi-2026", title: "Real Decreto 126/2026: salario mínimo interprofesional 2026", publisher: "Fieldfisher", url: "https://www.fieldfisher.com/es-es/locations/espana/actualidad/salario-minimo-interprofesional-2026", official: false, accessed: ACCESSED },
     { id: "boe-irpf", title: "Ley 35/2006 del IRPF (consolidated text, art. 9)", publisher: "Boletín Oficial del Estado", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764", official: true, accessed: ACCESSED },
   ],

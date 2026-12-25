@@ -69,11 +69,11 @@ export const ROUTES: VisaRoute[] = [
     passports: ["us", "uk", "other"],
     money: {
       kind: "monthly-income",
-      amount: 2442,
+      amount: 2572,
       currency: "EUR",
-      familyFirst: 915.75,
-      familyEach: 305.25,
-      label: "200% of Spain's minimum wage: €2,442/month (some consulates use ≈ €2,849)",
+      familyFirst: 964.5,
+      familyEach: 321.5,
+      label: "200% of Spain's minimum wage: €2,572/month from 1 Jan 2027 (some consulates use ≈ €3,000.67)",
     },
     conditions: [
       "Work for a company or clients outside Spain; Spanish clients max 20% of your work",
@@ -84,6 +84,7 @@ export const ROUTES: VisaRoute[] = [
     sources: [
       { title: "UGE digital nomad FAQ", url: "https://bibliovirtual.inclusion.gob.es/documents/d/unidadgrandesempresas/digital-nomad-faqs-english" },
       { title: "Spanish Consulate New York: telework visa", url: "https://exteriores.gob.es/Consulados/nuevayork/en/ServiciosConsulares/Paginas/Consular/Visado-de-teletrabajo.aspx" },
+      { title: "BOE: Real Decreto 1013/2026 (2027 minimum wage)", url: "https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24189.pdf" },
     ],
   },
   {
@@ -172,17 +173,18 @@ export const ROUTES: VisaRoute[] = [
     passports: ["us", "uk", "other"],
     money: {
       kind: "annual-salary",
-      amount: 50700,
+      amount: 53100,
       currency: "EUR",
-      label: "Job offer of €50,700+ gross a year (2026)",
-      altAmount: 45934.2,
-      altLabel: "€45,934.20 for shortage occupations, IT and recent graduates",
+      label: "Job offer of €53,100+ gross a year from 1 Jan 2027 (2026: €50,700)",
+      altAmount: 48108.6,
+      altLabel: "€48,108.60 for shortage occupations, IT and recent graduates (2026: €45,934.20)",
     },
     conditions: ["German or comparable degree", "Job contract of at least 6 months matching your qualification"],
     guide: "/guides/moving-from-us-to-germany",
     sources: [
       { title: "Make it in Germany: EU Blue Card", url: "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card" },
       { title: "Federal Employment Agency: Blue Card 2026", url: "https://www.arbeitsagentur.de/vor-ort/zav/working-and-living-in-germany/iss-en/issue-03-2026/blue-card" },
+      { title: "Federal Government: 2027 pension contribution ceiling (€106,200)", url: "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638" },
     ],
   },
   {
@@ -194,15 +196,18 @@ export const ROUTES: VisaRoute[] = [
     passports: ["us", "uk", "other"],
     money: {
       kind: "annual-salary",
-      amount: 5942 * 12,
+      amount: 6168 * 12,
       currency: "EUR",
-      label: "€5,942 gross a month if 30 or older (€4,357 under 30), excluding holiday allowance",
-      altAmount: 4357 * 12,
+      label: "€6,168 gross a month if 30 or older (€4,523 under 30) from 1 Jan 2027, excluding holiday allowance",
+      altAmount: 4523 * 12,
       altLabel: "under 30",
     },
     conditions: ["Employer must be a recognised sponsor with the IND"],
     guide: "/guides/moving-from-us-to-netherlands",
-    sources: [{ title: "IND: income requirements 2026", url: "https://ind.nl/en/required-amounts-income-requirements" }],
+    sources: [
+      { title: "IND: required amounts for 2027", url: "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known" },
+      { title: "IND: income requirements", url: "https://ind.nl/en/required-amounts-income-requirements" },
+    ],
   },
   {
     id: "nl-daft",

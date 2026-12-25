@@ -13,10 +13,10 @@ export const tor1TransferOfResidence: Guide = {
   kind: "topic",
   labels: { visas: "Who can claim the relief", costs: "Duty and VAT" },
 
-  title: "ToR1 Form: Bring Your Belongings to the UK Tax-Free (2026 Guide)",
+  title: "ToR1 Form: How to Claim Transfer of Residence Relief (2027)",
   description:
-    "The HMRC form for moving back to the UK from Spain, Portugal or anywhere abroad: who qualifies, what to list, the documents to upload and how the URN works.",
-  h1: "The ToR1 form: bringing your belongings back to the UK without duty or VAT",
+    "How to fill in HMRC's ToR1 application when moving back to the UK from Spain, Portugal or anywhere abroad: who qualifies, what to list, agents and the URN.",
+  h1: "ToR1 form: how to claim Transfer of Residence relief and bring your belongings to the UK tax-free",
 
   summary: [
     {
@@ -158,6 +158,21 @@ export const tor1TransferOfResidence: Guide = {
 
   faqs: [
     {
+      q: "What is a ToR1 form?",
+      a: "ToR1 is HMRC's online application for Transfer of Residence relief. You use it to claim relief from customs charges on your personal belongings and other goods when you move your home to the UK, and you can declare the goods before they're shipped. GOV.UK sometimes calls it form ToR01; it's the same application.",
+      sourceIds: ["govuk-tor1", "govuk-moving"],
+    },
+    {
+      q: "Can my removal company fill in the ToR1 for me?",
+      a: "Yes. An agent can apply on your behalf, but they need a letter of authority signed by you confirming they're allowed to act for you. You may also need to upload images of your lists of items; HMRC says PDF scans or JPEG photos usually work best.",
+      sourceIds: ["govuk-tor1"],
+    },
+    {
+      q: "Can I change my ToR1 application after sending it?",
+      a: "According to HMRC's answer on its community forum, you can add to an application after submitting it, but you can't amend what you've already sent. To withdraw an application, contact HMRC or the National Clearance Hub.",
+      sourceIds: ["hmrc-forum-tor"],
+    },
+    {
       q: "Which form do I need when returning to the UK from Spain?",
       a: "Form ToR1, HMRC's application for Transfer of Residence relief. It covers your furniture, personal belongings, car and pets if you've lived outside the UK for 12 months in a row. Apply online before your goods are shipped from Spain.",
       sourceIds: ["govuk-tor", "govuk-tor1"],
@@ -187,6 +202,7 @@ export const tor1TransferOfResidence: Guide = {
   sources: [
     { id: "govuk-tor", title: "Transfer of residence to the UK (updated 12 November 2025)", publisher: "GOV.UK (HM Revenue & Customs)", url: "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain", official: true, accessed: ACCESSED },
     { id: "govuk-tor1", title: "Application for transfer of residence relief (ToR1) (updated 12 November 2025)", publisher: "GOV.UK (HM Revenue & Customs)", url: "https://www.gov.uk/guidance/application-for-transfer-of-residence-relief-tor1", official: true, accessed: ACCESSED },
+    { id: "hmrc-forum-tor", title: "Queries for TOR application (HMRC answer)", publisher: "HMRC Community Forum", url: "https://community.hmrc.gov.uk/customerforums/ie/fd9b7ac7-686f-ef11-a4e5-6045bd0c9308", official: false, accessed: "2026-12-25" },
     { id: "govuk-moving", title: "Moving personal belongings to the UK", publisher: "GOV.UK", url: "https://www.gov.uk/moving-to-uk", official: true, accessed: ACCESSED },
     { id: "govuk-vehicle-declaration", title: "Importing vehicles into the UK: making an import declaration", publisher: "GOV.UK", url: "https://www.gov.uk/importing-vehicles-into-the-uk/making-import-declaration", official: true, accessed: ACCESSED },
     { id: "govuk-cpc", title: "Additional Procedure Code C-Series (Appendix 2A): C01", publisher: "GOV.UK (HM Revenue & Customs)", url: "https://www.gov.uk/government/publications/appendix-2-de-111-additional-procedure-codes-of-the-customs-declaration-service-cds/additional-procedure-code-c-series-appendix-2a", official: true, accessed: ACCESSED },

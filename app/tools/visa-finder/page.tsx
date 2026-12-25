@@ -9,9 +9,9 @@ import { SITE_URL } from "@/lib/site";
 import AppQr from "@/components/ui/app-qr";
 import AppDownload from "@/components/ui/app-download";
 
-const TITLE = "Which Visa Could I Get? Free 2026 Visa Finder for Moving Abroad";
+const TITLE = "Which Visa Could I Get? Free 2027 Visa Finder for Moving Abroad";
 const DESCRIPTION =
-  "Answer a few questions and see which visas fit your move — Spain, Portugal, Germany, the Netherlands, Dubai, Thailand, Mexico and Australia — checked against 2026 income rules.";
+  "Answer a few questions and see which visas fit your move — Spain, Portugal, Germany, the Netherlands, Dubai, Thailand, Mexico and Australia — checked against the latest income rules, including the 2027 changes.";
 const URL = `${SITE_URL}/tools/visa-finder`;
 
 export const metadata: Metadata = {
@@ -42,7 +42,7 @@ async function getRates(): Promise<Rates> {
 const FAQS = [
   {
     q: "Which country has the easiest digital nomad visa income requirement?",
-    a: "Among the euro-based routes in this tool, Spain's telework visa has the lowest monthly figure: €2,442 (200% of the minimum wage). Portugal's D8 asks €3,680 and Dubai US$3,500. Each also has other conditions.",
+    a: "Among the euro-based routes in this tool, Spain's telework visa has the lowest monthly figure: €2,572 from 1 January 2027 (200% of the minimum wage). Portugal's D8 asks €3,680 and Dubai US$3,500. Each also has other conditions.",
   },
   {
     q: "Can I move abroad on savings without working?",
@@ -91,7 +91,7 @@ export default async function VisaFinderPage() {
             </h1>
             <p className="mt-6 text-lg leading-8 text-slate-600">
               Tell us how you'll support yourself and where your passport is from. We'll show the visas that fit and
-              check your numbers against each route's 2026 money rule — every figure comes from an official source.
+              check your numbers against each route's current money rule, including the changes from 1 January 2027 — every figure comes from an official source.
             </p>
           </div>
 
